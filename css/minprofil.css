@@ -1,0 +1,252 @@
+
+/* =========================
+   PROFILSIDE
+   ========================= */
+
+.profile-page {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+
+/* Overskrift */
+.profile-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.profile-title h1 {
+    font-size: 2.3rem;
+    margin-bottom: 8px;
+}
+
+.profile-title p {
+    color: #666;
+}
+
+
+/* =========================
+   PROFILKORT
+   ========================= */
+
+.profile-card {
+    background-color: white;
+
+    border-radius: 12px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+
+    overflow: hidden;
+}
+
+
+/* Øverste del av profilkortet */
+.profile-header {
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 30px;
+
+    background-color: #f5f8fb;
+
+    border-bottom: 1px solid #e5e5e5;
+}
+
+
+/* Midlertidig profilbilde */
+.profile-image {
+    width: 80px;
+    height: 80px;
+
+    border-radius: 50%;
+
+    background-color: #1769aa;
+
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+
+/* Navnet ved siden av bildet */
+.profile-name h2 {
+    margin-bottom: 5px;
+}
+
+.profile-name p {
+    color: #777;
+}
+
+
+/* =========================
+   PROFILINFORMASJON
+   ========================= */
+
+.profile-information {
+    padding: 10px 30px 30px;
+}
+
+
+/* En rad med informasjon */
+.profile-row {
+    display: grid;
+
+    grid-template-columns: 200px 1fr;
+
+    padding: 18px 0;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+
+/* Venstre kolonne */
+.profile-label {
+    font-weight: bold;
+
+    color: #555;
+}
+
+
+/* Fjerner streken fra siste rad */
+.profile-row:last-child {
+    border-bottom: none;
+}
+
+
+/* =========================
+   MOBIL
+   ========================= */
+
+@media (max-width: 600px) {
+
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-row {
+        grid-template-columns: 1fr;
+
+        gap: 5px;
+    }
+
+}
+
+.profile-logout {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 12px 30px 0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.profile-logout .button {
+    border: 0;
+    font: inherit;
+    cursor: pointer;
+}
+
+.profile-logout .button:hover,
+.profile-logout .button:focus-visible,
+.profile-logout .button:active {
+    background-color: #b42318;
+}
+
+
+/* Redigering av profil */
+
+.profile-edit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 20px 0 32px;
+}
+
+.profile-edit-form label {
+    font-weight: 600;
+}
+
+.profile-edit-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+.profile-edit-form input:focus-visible {
+    outline: 2px solid #1769aa;
+    outline-offset: 2px;
+}
+
+.profile-edit-form .button {
+    align-self: flex-start;
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+.profile-information h3 {
+    margin-top: 28px;
+    font-size: 1.2rem;
+}
+
+.profile-success {
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #86c69a;
+    border-radius: 6px;
+    background: #eefaf1;
+    color: #176331;
+}
+
+.profile-error {
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #e5a0a0;
+    border-radius: 6px;
+    background: #fff1f1;
+    color: #9b2020;
+}
+
+.profile-error ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+/* Knapper for profilredigering */
+.profile-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+#edit-profile {
+    margin-top: 20px;
+}
+
+#cancel-profile,
+#cancel-password {
+    background-color: #e5e7eb;
+    color: #1f2937;
+    border: 1px solid #cbd5e1;
+}
+
+#cancel-profile:hover,
+#cancel-password:hover {
+    background-color: #d1d5db;
+}
+
+#password-details,
+#password-edit {
+    margin-top: 24px;
+}
